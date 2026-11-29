@@ -1,0 +1,5 @@
+/backend/**/target/
+/dist/
+.tools/
+*.log
+.DS_Store
